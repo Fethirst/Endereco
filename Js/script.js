@@ -6,7 +6,7 @@ const uf = document.getElementById("uf");
 
 // Máscara automática do CEP
 cep.addEventListener("input", () => {
-    let valor = cep.value.replace(/\D/g, ""); // Só dígito
+    let valor = cep.value.replace(/\D/g, ""); // Só dígitos
     valor = valor.replace(/^(\d{5})(\d{0,3})/, "$1-$2"); // coloca hífen depois de 5 dígitos
     cep.value = valor;
 });
